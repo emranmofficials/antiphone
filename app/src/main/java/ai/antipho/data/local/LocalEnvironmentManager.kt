@@ -62,7 +62,7 @@ object LocalEnvironmentManager {
     private const val MIN_BOOTSTRAP_SIZE_BYTES = 10 * 1024 * 1024L
 
     const val HARDCODED_ROOTFS_URL = "https://github.com/emranmofficials/antiphone/releases/download/rootfs-v2/bootrapz_2026-11-19.zip"
-    const val HARDCODED_ROOTFS_TAG = "rootfs-v1"
+    const val HARDCODED_ROOTFS_TAG = "rootfs-v2"
     const val HARDCODED_ROOTFS_ASSET = "bootrapz_2026-11-19.zip"
     const val HARDCODED_ROOTFS_SIZE_BYTES = 350 * 1024 * 1024L
 
