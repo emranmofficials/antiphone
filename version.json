@@ -1,8 +1,9 @@
 {
-  "version_code": 10,
-  "version_name": "1.0.9",
+  "version_code": 11,
+  "version_name": "1.0.10",
   "min_supported_version_code": 1,
   "changelog": [
+    "1.0.10: pass --token to the bridge at launch so app and bridge tokens always match",
     "1.0.9: pinned bootrapz sha256 updated for AntiPhone-rebuilt ai.antipho archives",
     "1.0.8: all GitHub downloads mirrored to emranmofficials/antiphone (bootrapz, netcap, render, updater)",
     "1.0.7: HuggingFace bootrapz mirror moved to emranmofficials/antiphone-rootfs-v2",
